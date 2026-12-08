@@ -1,0 +1,21 @@
+name: kshetravision
+channels:
+  - conda-forge
+dependencies:
+  - scikit-learn
+  - pip
+  - shapely
+  - numpy
+  - rasterio
+  - ipykernel
+  - folium
+  - geopandas
+  - tqdm
+  - pandas
+  - jupyterlab
+  - pyproj
+  - rioxarray
+  - matplotlib
+  - python=3.12
+  - scipy
+prefix: /Users/anantsingh/miniforge3/envs/kshetravision
