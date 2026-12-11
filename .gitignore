@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Conda / virtual environments
+.conda/
+venv/
+.env
+
+# Raw datasets
+data/raw/*
+
+# Generated QGIS metadata
+*.qmd
+
+# Temporary files
+*.log
